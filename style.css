@@ -1,0 +1,29 @@
+.card{
+  background:#141414;
+  padding:20px;
+  border-radius:20px;
+  border:2px solid red;
+  transition:0.3s;
+  overflow:hidden;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 20px red;
+}
+
+.card img{
+  width:100%;
+  height:550px;
+  object-fit:contain;
+  border-radius:15px;
+  margin-top:15px;
+  background:black;
+}
+
+.card h3{
+  color:red;
+  margin-bottom:15px;
+  font-size:30px;
+  text-align:center;
+}
